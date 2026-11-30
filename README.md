@@ -25,11 +25,6 @@ No root rights, no telemetry. [Download](https://github.com/f1devbin/my-ip-geo-p
 Zigbee coordinator for Home Assistant. Flash it from the browser, plug it in, press "Add": the integration checks the
 board over ZBOSS and sets up Zigbee2MQTT on its own. [Flash the firmware](https://f1devbin.github.io/c6-zigbee-stick/).
 
-**[GrodnoBikeClub](https://github.com/f1devbin/GrodnoBikeClub)**, a daily Telegram digest of cycling news from
-Belarus and Grodno with the weather and exchange rates. It runs on GitHub Actions: an AI model picks and rewrites the
-news, politics and accidents are filtered out. [Channel](https://t.me/GrodnoBikeClub) ·
-[website](https://f1devbin.github.io/GrodnoBikeClub/).
-
 #### What I work with
 
 PHP 8, Python, JavaScript, QML, MariaDB, SQLite, Nginx, systemd, Ubuntu, Armbian, GitHub Actions, Telegram Bot API,
