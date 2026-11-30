@@ -34,3 +34,9 @@ Home Assistant, ESP32.
 
 Questions, bug reports and ideas go to the issues of the project. Russian is my native language and English is
 fine too; you can also write in your own language, I'll use a translator.
+
+---
+
+## По-русски
+
+Профиль разработчика: домашняя инфраструктура, ESP32/IoT, PHP/Python и Telegram-боты.
